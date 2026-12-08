@@ -1,0 +1,601 @@
+q,type,fabric,confidence,reason
+q001,sleeveless_dress,regular,sure,tiered black camisole dress in opaque woven cotton
+q002,short_sleeve_dress,regular,sure,striped short-sleeve dress in crisp woven cotton
+q003,leggings,regular,sure,high-waisted athletic leggings with side logo stripe
+q004,skirt,regular,unsure,houndstooth woven mini skirt with fuzzy trim
+q005,sweater,regular,sure,Fair Isle patterned knitted pullover sweater
+q006,skirt,thin,sure,fluid printed satin-like midi skirt
+q007,long_coat,heavy,unsure,thigh-length cream puffy padded parka with fur hood
+q008,sweatshirt,regular,sure,black pullover hoodie with red sleeve stripes
+q009,short_sleeve_dress,regular,sure,blue floral short-sleeve jersey dress
+q010,short_jacket,regular,sure,classic blue denim jacket with chest flap pockets
+q011,short_jacket,heavy,sure,grey puffy quilted hooded puffer jacket
+q012,trousers,regular,sure,dark blue denim jeans
+q013,sleeveless_top,thin,sure,perforated athletic mesh gradient tank top
+q014,t_shirt,regular,sure,white cotton crew-neck graphic T-shirt
+q015,blazer,regular,sure,black tailored blazer with ruched sleeves
+q016,sweatshirt,regular,sure,slate blue crewneck cotton sweatshirt
+q017,shorts,regular,sure,black drawstring elastic-waist cotton shorts
+q018,short_jacket,heavy,unsure,brown quilted padded belted faux-leather jacket
+q019,skirt,thick,unsure,navy pleated plush velvet maxi skirt
+q020,short_jacket,heavy,sure,red quilted padded jacket with faux-fur hood
+q021,sweater,regular,sure,camel ribbed mock-neck knitted sweater
+q022,shorts,regular,sure,light-wash frayed denim shorts
+q023,short_jacket,heavy,sure,red puffy quilted down jacket
+q024,sweatshirt,regular,sure,light blue pullover cotton hoodie
+q025,sweatshirt,regular,sure,charcoal crewneck sweatshirt with beaded text
+q026,long_sleeve_top,regular,unsure,black asymmetrical collared shirt with rolled sleeves
+q027,t_shirt,regular,sure,plain black cotton crew-neck T-shirt
+q028,long_coat,regular,sure,black belted lapel duster coat
+q029,short_jacket,heavy,sure,brown glossy puffy quilted down jacket
+q030,short_sleeve_shirt,regular,sure,black short-sleeve cotton polo shirt
+q031,short_sleeve_dress,thin,unsure,light blue floral airy wrap mini dress
+q032,short_jacket,heavy,sure,cream puffy button-front down jacket
+q033,sleeveless_top,regular,sure,mint green athletic tank top with shorts
+q034,shorts,regular,sure,white floral tailored woven cotton shorts
+q035,long_sleeve_top,regular,sure,dark button-down shirt with white line print
+q036,long_sleeve_top,regular,sure,black mock-neck long-sleeve jersey top
+q037,long_coat,thick,sure,olive green fishtail parka with fleece-lined hood
+q038,cardigan,thin,sure,dusty pink fine sheer-knit open cardigan
+q039,long_coat,thick,unsure,grey brushed wool-blend longline shirt coat
+q040,long_coat,regular,unsure,olive green cotton-blend drawstring parka
+q041,long_sleeve_top,thin,unsure,red toile printed fluid button-down tunic shirt
+q042,short_sleeve_shirt,regular,sure,white short-sleeve cotton button-down shirt
+q043,short_jacket,thick,unsure,beige faux-suede biker jacket with quilted shoulders
+q044,long_coat,heavy,sure,long cream puffy down coat with black fur hood
+q045,long_sleeve_top,thin,sure,pink woven linen button-down shirt
+q046,sleeveless_top,regular,unsure,dark teal tank top with eyelet hem
+q047,shorts,thick,sure,charcoal grey sweatshirt-fabric drawstring shorts
+q048,sleeveless_dress,thin,sure,peach swiss-dot chiffon wrap dress
+q049,trousers,regular,sure,navy high-waisted pull-on tapered trousers
+q050,long_coat,thick,unsure,plaid brushed belted coat with flap pockets
+q051,sweater,regular,sure,navy and cream houndstooth knitted sweater
+q052,trousers,regular,sure,black cotton cargo jogger pants with cuffs
+q053,long_sleeve_dress,thick,unsure,cream chunky cable-knit turtleneck sweater dress
+q054,trousers,regular,sure,black woven drawstring utility jogger pants
+q055,long_sleeve_top,regular,unsure,cream collared peplum blouse with silky flared cuffs
+q056,sweatshirt,regular,sure,navy crewneck sweatshirt with collegiate print
+q057,trousers,regular,sure,navy pleated cotton chino trousers
+q058,short_jacket,heavy,sure,dark green padded bomber jacket with fur hood
+q059,skirt,regular,sure,purple tailored woven knee-length skirt
+q060,sweatshirt,regular,sure,charcoal crewneck sweatshirt with graphic print
+q061,skirt,regular,sure,black button-front woven mini skirt with pockets
+q062,shorts,regular,unsure,orange drawstring elastic-waist woven shorts
+q063,skirt,thin,sure,mustard pleated chiffon midi skirt with print
+q064,sweatshirt,regular,sure,olive green pullover cotton hoodie
+q065,sleeveless_top,regular,sure,white cotton graphic tank top
+q066,short_sleeve_dress,thin,unsure,light blue ruched-sleeve flowy midi dress
+q067,short_jacket,regular,sure,white zip-up bomber jacket
+q068,sweatshirt,regular,sure,navy and grey raglan pullover hoodie
+q069,leggings,regular,sure,plain black opaque knit leggings
+q070,blazer,regular,sure,black double-breasted blazer with plaid cuffs
+q071,long_sleeve_dress,regular,sure,slate blue button-placket skater mini dress
+q072,shorts,regular,sure,black frayed-hem denim shorts
+q073,long_sleeve_top,regular,sure,light blue jersey top with tiered ruffle sleeves
+q074,sweater,regular,sure,light blue V-neck knitted pullover sweater
+q075,long_coat,regular,sure,classic khaki double-breasted belted trench coat
+q076,sweater,regular,sure,navy fine-knit crewneck pullover sweater
+q077,skirt,regular,sure,black faux-leather mini skirt with lace hem
+q078,short_jacket,thick,sure,brown plaid brushed wool-blend zip jacket
+q079,shorts,thin,unsure,black lightweight athletic running shorts
+q080,sleeveless_top,regular,unsure,navy embroidered mesh-shoulder cap-sleeve top
+q081,long_sleeve_dress,thick,sure,cream chunky textured cable-knit sweater dress
+q082,long_sleeve_top,thin,sure,white sheer chiffon blouse with braided front trim
+q083,trousers,regular,sure,black pinstripe slim tailored trousers
+q084,long_sleeve_top,thin,unsure,terracotta V-neck lightweight jersey top
+q085,shorts,thick,sure,colorblock sweat shorts in sweatshirt fabric
+q086,short_jacket,regular,sure,cream cotton twill utility overshirt jacket
+q087,trousers,regular,sure,slate blue tailored suiting dress trousers
+q088,sweatshirt,regular,sure,blue hoodie with green graphic print on back
+q089,short_jacket,thick,unsure,black fur-trimmed hooded jacket with back text
+q090,short_jacket,regular,sure,olive green nylon zip bomber jacket
+q091,short_sleeve_shirt,thin,unsure,white short-sleeve lightweight linen-cotton shirt
+q092,sweater,thick,sure,pink fuzzy brushed-yarn pullover sweater
+q093,long_sleeve_top,thin,sure,mustard yellow fluid wrap blouse with tie
+q094,sweatshirt,regular,sure,burgundy pullover cotton hoodie
+q095,t_shirt,regular,sure,plain black cotton crew-neck T-shirt
+q096,outer_vest,thick,sure,cream lightly padded onion-quilted long vest
+q097,leggings,regular,sure,grey heathered athletic leggings with black waistband
+q098,long_coat,heavy,unsure,grey quilted padded thigh-length down parka
+q099,short_jacket,thick,sure,charcoal brushed wool-cloth collared jacket
+q100,long_sleeve_dress,regular,unsure,olive green long-sleeve cotton canvas utility jumpsuit
+q101,t_shirt,regular,sure,pink snakeskin print cotton crew-neck T-shirt
+q102,trousers,regular,sure,dark blue slim-fit denim jeans
+q103,trousers,regular,sure,beige tailored suiting dress trousers
+q104,trousers,thick,unsure,patterned drawstring elastic-cuff sweatpants
+q105,trousers,thick,sure,burgundy moto-paneled fleece sweatpants
+q106,trousers,thick,sure,black drawstring cotton sweatpants with bear print
+q107,blazer,regular,sure,plaid double-breasted blazer with teal buttons
+q108,sweatshirt,regular,sure,grey speckled cropped pullover hoodie
+q109,sleeveless_dress,regular,sure,sleeveless colorblock flared dress with striped waist tie
+q110,short_jacket,regular,sure,black belted button-front faux-leather jacket
+q111,long_coat,thick,sure,olive green lined fishtail parka with drawstring waist
+q112,sweater,regular,sure,mustard yellow textured-yoke knitted sweater
+q113,sleeveless_top,regular,unsure,close-up of dark grey V-neck draped top
+q114,short_sleeve_shirt,regular,sure,navy fine-knit short-sleeve polo shirt
+q115,long_coat,heavy,sure,black knee-length puffy hooded down coat
+q116,long_sleeve_top,thin,unsure,white mandarin-collar lightweight linen popover shirt
+q117,long_sleeve_top,thin,sure,white fluid V-neck collared tunic blouse
+q118,blazer,regular,sure,abstract patterned single-button tailored blazer
+q119,t_shirt,regular,sure,white graphic T-shirt shown with black leggings
+q120,short_jacket,thick,unsure,olive green insulated parka jacket with fur hood
+q121,short_sleeve_shirt,regular,sure,black-and-white gingham smocked puff-sleeve blouse
+q122,sweatshirt,regular,sure,heathered purple half-zip cropped hoodie
+q123,trousers,thin,unsure,navy geometric-print fluid lightweight trousers
+q124,sweatshirt,regular,sure,coral pink pullover cotton hoodie
+q125,short_sleeve_shirt,regular,sure,pink square-neck puff-sleeve cotton blouse
+q126,trousers,thick,sure,black-and-grey plaid brushed wool-blend trousers
+q127,cardigan,regular,sure,close-up of black button-front knit cardigan
+q128,trousers,regular,sure,black cotton utility drawstring jogger pants
+q129,short_jacket,thick,sure,blue denim jacket with sherpa fleece lining
+q130,sleeveless_dress,thin,sure,periwinkle blue pleated chiffon maxi dress
+q131,long_sleeve_top,regular,sure,light pink floral long-sleeve cotton jersey top
+q132,short_jacket,heavy,sure,light blue puffy quilted stand-collar puffer jacket
+q133,short_jacket,thick,sure,navy diamond-quilted lightly padded moto jacket
+q134,t_shirt,regular,sure,dusty pink cotton graphic T-shirt
+q135,long_coat,thick,unsure,mauve collarless zip-front structured coat
+q136,trousers,regular,sure,black cropped slit-hem trousers with lace insert
+q137,long_sleeve_top,thin,sure,powder blue fluid gathered-neck blouse
+q138,sweatshirt,regular,sure,red cartoon graphic hoodie with striped trim
+q139,short_jacket,thin,unsure,dark patterned lightweight hooded windbreaker
+q140,sweater,regular,sure,bright red ribbed-knit turtleneck sweater
+q141,shorts,regular,sure,navy floral-print cuffed cotton shorts
+q142,sweatshirt,regular,sure,beige pullover cotton hoodie with pocket patch
+q143,short_sleeve_dress,thin,sure,blue floral sheer chiffon flutter-sleeve dress
+q144,long_sleeve_dress,thin,sure,black sparkly sheer-mesh belted wrap maxi dress
+q145,leggings,regular,sure,dark plum athletic leggings with contoured side panels
+q146,short_jacket,regular,sure,black bomber jacket with camo sleeves
+q147,short_jacket,thick,unsure,light blue textured woven utility jacket
+q148,long_sleeve_top,thin,unsure,white fluid split-neck popover blouse
+q149,short_jacket,heavy,sure,black puffy cropped zip puffer jacket
+q150,short_sleeve_dress,regular,unsure,close-up of light blue floral woven cotton fabric
+q151,long_coat,thick,unsure,navy crane-embroidered tie coat with burgundy fleece lining
+q152,t_shirt,regular,sure,dusty pink seamless athletic T-shirt
+q153,short_jacket,thick,sure,navy corduroy zip-up bomber jacket
+q154,blazer,regular,sure,dark navy single-breasted tailored blazer
+q155,t_shirt,regular,sure,heather grey cotton pocket T-shirt
+q156,skirt,thin,sure,sage green gathered linen midi skirt
+q157,blazer,thick,unsure,charcoal pinstripe textured wool-blend blazer
+q158,long_coat,thick,unsure,black drawstring winter parka with faux-fur hood
+q159,trousers,thin,unsure,cream wide-leg striped linen-blend trousers
+q160,blazer,regular,sure,mustard yellow tailored suit blazer
+q161,blazer,regular,unsure,slate-blue unstructured open-front blazer
+q162,t_shirt,regular,sure,sage green plain cotton crew-neck T-shirt
+q163,long_coat,thick,sure,beige wool-cloth double-breasted belted coat
+q164,short_jacket,heavy,sure,striped black and teal plush faux-fur jacket
+q165,skirt,thick,sure,charcoal chunky ribbed-knit midi skirt
+q166,sweatshirt,regular,sure,black crewneck sweatshirt with white sleeve stripes
+q167,short_jacket,regular,sure,light grey mesh-lined hooded windbreaker
+q168,sweatshirt,regular,sure,golden-yellow pullover cotton hoodie
+q169,sleeveless_dress,regular,sure,black belted zip-front sleeveless romper
+q170,sweatshirt,regular,unsure,brown half-zip ribbed cotton pullover sweatshirt
+q171,short_jacket,regular,sure,navy nylon bomber jacket with striped hem layer
+q172,long_sleeve_dress,thin,sure,black sheer ruffled long-sleeve mini dress
+q173,sleeveless_dress,regular,unsure,white textured eyelet A-line sleeveless dress
+q174,short_sleeve_dress,thin,unsure,navy off-shoulder tiered flowy mini dress
+q175,skirt,thick,sure,black flared wool-cloth A-line midi skirt
+q176,sweater,thick,sure,orange marled chunky ribbed-knit sweater
+q177,long_sleeve_dress,regular,sure,navy knitted long-sleeve fit-and-flare dress
+q178,long_coat,thick,unsure,black insulated hooded winter parka
+q179,trousers,regular,sure,black grommet-cuff trousers with ring chain
+q180,short_jacket,heavy,sure,cream puffy double-breasted down jacket
+q181,long_sleeve_dress,thin,sure,black sheer crinkled chiffon tiered dress
+q182,t_shirt,regular,sure,red cotton graphic T-shirt
+q183,short_jacket,thick,unsure,olive bomber jacket with quilted camo lining
+q184,trousers,regular,sure,light blue pinstripe tailored trousers
+q185,trousers,regular,sure,navy and white vertical-striped trousers
+q186,sweater,regular,sure,charcoal grey knitted crewneck sweater
+q187,long_coat,thick,sure,black-and-grey plaid brushed wool coat
+q188,skirt,thick,unsure,brown plaid wool-blend pleated mini skirt
+q189,sleeveless_dress,regular,sure,dusty pink jersey camisole mini dress
+q190,trousers,regular,sure,black side-striped elastic-cuff track pants
+q191,skirt,regular,sure,blue denim asymmetrical button-front skirt
+q192,shorts,regular,sure,light blue cotton tailored chino shorts
+q193,short_jacket,regular,unsure,blue denim oversized utility shirt jacket
+q194,skirt,thin,unsure,white and blue marbled fluid maxi skirt
+q195,short_sleeve_dress,thin,sure,cream frog-button dress with sheer floral chiffon trim
+q196,leggings,regular,sure,packaged black knit stirrup leggings
+q197,shorts,regular,sure,dark blue cuffed denim shorts
+q198,short_jacket,thick,sure,black hybrid lightly-quilted hooded jacket
+q199,long_coat,regular,sure,caramel asymmetrical-zip trench coat
+q200,short_jacket,thick,unsure,black patterned quilted bomber jacket
+q201,trousers,regular,sure,washed black wide-leg denim jeans
+q202,sleeveless_top,regular,sure,white cotton tank top with poplin shoulder ruffles
+q203,sweater,thick,sure,grey marled chunky cable-knit sweater
+q204,shorts,regular,sure,black cotton utility cargo shorts
+q205,sleeveless_dress,thin,sure,patterned dark spaghetti-strap flowy swing dress
+q206,short_sleeve_shirt,regular,unsure,white cotton top with puff elbow sleeves
+q207,trousers,thick,sure,dark brown flared corduroy trousers
+q208,long_sleeve_dress,thin,sure,tan sheer ruffled-collar tiered chiffon maxi dress
+q209,trousers,regular,sure,black slim trousers with colorful webbing belt
+q210,short_sleeve_shirt,regular,sure,rust brown short-sleeve cotton polo shirt
+q211,sweater,thick,unsure,black oversized chunky ribbed turtleneck sweater
+q212,t_shirt,regular,sure,white cotton crew-neck graphic T-shirt
+q213,short_jacket,thick,unsure,black leather bomber jacket with plush lining
+q214,t_shirt,regular,unsure,white scoop-neck cotton pocket T-shirt
+q215,t_shirt,regular,sure,white cotton graphic T-shirt with apple print
+q216,t_shirt,regular,sure,plain black fitted cotton T-shirt
+q217,long_sleeve_top,regular,sure,navy mandarin-collar cotton button-down shirt
+q218,short_sleeve_shirt,thin,sure,light blue floral sheer tie-sleeve blouse
+q219,sweatshirt,regular,sure,black crewneck sweatshirt with hem zippers
+q220,sweatshirt,regular,sure,white zip-up cotton hoodie with red strap
+q221,outer_vest,thick,sure,pink lightly quilted sleeveless vest
+q222,trousers,thick,sure,heather grey drawstring fleece sweatpants
+q223,short_jacket,thin,unsure,mint and white lightweight hooded windbreaker
+q224,sleeveless_dress,regular,unsure,yellow plaid handkerchief-hem camisole dress
+q225,sweater,regular,sure,camel fine-knit half-zip sweater
+q226,long_coat,thick,sure,black single-breasted tailored wool overcoat
+q227,short_sleeve_dress,regular,sure,navy striped short-sleeve sheath dress
+q228,t_shirt,regular,sure,white cotton graphic T-shirt
+q229,shorts,regular,sure,camo cotton twill cargo shorts
+q230,short_jacket,thick,unsure,black quilted embossed bomber jacket
+q231,blazer,thick,sure,navy corduroy oversized blazer
+q232,long_coat,thick,unsure,brown belted padded wrap coat
+q233,long_sleeve_top,regular,sure,red ribbed ruched-front off-shoulder top
+q234,sleeveless_top,thin,sure,black floral airy woven camisole top
+q235,trousers,thick,sure,black drawstring cotton fleece sweatpants
+q236,skirt,thin,unsure,dark teal floral fluid wrap midi skirt
+q237,sweater,thin,unsure,black-and-white striped fine-knit turtleneck
+q238,trousers,regular,sure,light-wash straight-leg denim jeans
+q239,outer_vest,heavy,sure,white puffy quilted drawstring puffer vest
+q240,sleeveless_dress,regular,sure,light blue embroidered denim tie-strap mini dress
+q241,trousers,thick,sure,heather grey fleece sweatpants
+q242,long_sleeve_top,regular,sure,burgundy turtleneck long-sleeve jersey top
+q243,long_sleeve_top,regular,sure,white mandarin-collar cotton button-down shirt
+q244,long_sleeve_dress,thin,sure,burgundy chiffon pleated long-sleeve midi dress
+q245,shorts,regular,sure,black woven cotton drawstring shorts
+q246,long_coat,regular,unsure,slate-blue cotton-blend drawstring parka
+q247,long_coat,thick,unsure,red insulated winter parka with fur hood
+q248,short_jacket,heavy,sure,coral pink puffy quilted stand-collar jacket
+q249,long_sleeve_top,regular,sure,striped poplin button-down shirt with tie waist
+q250,t_shirt,regular,sure,burgundy cotton T-shirt with beaded applique
+q251,sweater,regular,sure,burgundy fine-knit crewneck sweater
+q252,short_jacket,regular,sure,light blue distressed denim jacket with cutouts
+q253,sleeveless_dress,regular,sure,black ribbed-knit button-front sleeveless dress
+q254,sweater,regular,sure,rust brown smooth-knit embroidered sweater
+q255,sweater,regular,sure,navy distressed-detail knitted sweater
+q256,trousers,regular,sure,black pleated tapered woven trousers
+q257,long_sleeve_top,regular,sure,black mandarin-collar cotton shirt
+q258,skirt,thick,unsure,black fitted knit-like maxi skirt
+q259,sleeveless_top,thin,sure,mauve V-neck fluid woven camisole top
+q260,long_coat,thick,sure,cream textured wool-blend long coat
+q261,long_coat,regular,sure,light blue embroidered drawstring parka coat
+q262,skirt,thin,sure,black sheer pleated paperbag mini skirt
+q263,skirt,thick,unsure,black velvet floral-embroidered mini skirt
+q264,outer_vest,heavy,sure,white longline puffy quilted down vest
+q265,sweater,regular,sure,grey ribbed-knit mock-neck pullover sweater
+q266,sweatshirt,regular,sure,white pullover cotton hoodie with logo
+q267,trousers,thick,unsure,navy wide-leg knit lounge pants
+q268,outer_vest,thick,unsure,black quilted lapel-collar long vest
+q269,t_shirt,regular,sure,white cotton T-shirt with ruffled collar
+q270,short_jacket,heavy,unsure,burgundy glossy quilted down jacket
+q271,blazer,thick,sure,brown herringbone wool-blend oversized blazer
+q272,trousers,thick,sure,olive green drawstring fleece sweatpants
+q273,t_shirt,regular,sure,charcoal heather cotton crew-neck T-shirt
+q274,long_sleeve_dress,regular,sure,sage green belted cotton shirt dress
+q275,blazer,regular,sure,olive pinstripe tailored suit blazer
+q276,long_sleeve_top,regular,sure,red turtleneck long-sleeve jersey top
+q277,trousers,regular,sure,blue distressed denim bib overalls
+q278,trousers,regular,sure,blue denim jeans with frayed hem
+q279,long_sleeve_top,thin,unsure,dark green polka-dot fluid drawstring tunic
+q280,short_jacket,regular,sure,sage green nylon zip bomber jacket
+q281,leggings,regular,sure,dark grey colorblock athletic leggings
+q282,short_jacket,regular,unsure,black-and-white sequined collarless jacket
+q283,skirt,thin,sure,charcoal woven linen slit maxi skirt
+q284,leggings,regular,sure,brown faux-leather pull-on leggings
+q285,outer_vest,thick,sure,red lightly padded frog-button long vest
+q286,sleeveless_top,regular,sure,cream ribbed-knit lace-trim tank top
+q287,long_coat,regular,sure,rust-red trench coat with plaid undercollar
+q288,skirt,thick,sure,camel brushed wool-blend mini skirt
+q289,short_sleeve_shirt,regular,sure,blue chambray short-sleeve button-down shirt
+q290,trousers,regular,unsure,royal blue side-striped wide-leg track pants
+q291,short_sleeve_shirt,regular,sure,white geometric line-print short-sleeve shirt
+q292,sweater,regular,sure,blush pink soft-knit mock-neck sweater
+q293,sleeveless_dress,regular,unsure,grey tiered ruffle camisole maxi dress
+q294,long_coat,thick,sure,oatmeal wool-blend belted wrap coat
+q295,trousers,regular,sure,olive-brown elastic-waist cotton chino pants
+q296,trousers,regular,sure,black lace-up slit-hem cropped jeans
+q297,trousers,thick,sure,grey moto-paneled fleece sweatpants
+q298,long_sleeve_dress,thin,sure,multicolor geometric fluid wrap maxi dress
+q299,long_coat,regular,sure,black asymmetrical-zip belted trench coat
+q300,long_sleeve_dress,regular,sure,black-and-grey colorblock ponte shift dress
+q301,short_jacket,heavy,unsure,white puffy hooded utility parka jacket
+q302,sweater,regular,sure,cream scalloped ribbed-knit mock-neck sweater
+q303,long_sleeve_top,regular,sure,white ribbed-knit graphic long-sleeve top
+q304,trousers,regular,sure,charcoal pinstripe relaxed suiting trousers
+q305,long_coat,thick,sure,mustard wool-blend long open coat
+q306,short_jacket,thick,sure,cream sherpa fleece cropped jacket
+q307,short_jacket,thick,unsure,olive lightly-padded quilted jacket
+q308,trousers,regular,sure,medium-blue slim-fit denim jeans
+q309,skirt,regular,sure,black button-front woven midi skirt
+q310,blazer,regular,sure,grey two-button tailored suit blazer
+q311,long_sleeve_dress,thin,unsure,pale yellow twist-front flowy mini dress
+q312,sleeveless_dress,regular,unsure,close-up of plaid suiting sleeveless dress
+q313,sweatshirt,regular,sure,red raglan pullover cotton hoodie
+q314,long_sleeve_top,regular,sure,blush pink and grey long-sleeve jersey tops
+q315,short_sleeve_dress,thin,sure,pink floral airy tiered midi dress
+q316,long_sleeve_dress,thin,unsure,snakeskin-print fluid shirt dress
+q317,blazer,regular,sure,black tailored blazer worn over denim shirt
+q318,sweater,regular,sure,oatmeal ribbed-knit crewneck sweater
+q319,trousers,thick,sure,charcoal corduroy relaxed tapered pants
+q320,long_coat,regular,sure,sage-green ring-belted trench coat
+q321,long_coat,thick,sure,plaid wool-blend belted double-breasted coat
+q322,sleeveless_dress,regular,sure,mauve draped sleeveless maxi dress or jumpsuit
+q323,short_sleeve_dress,thin,sure,leaf-print airy V-neck mini dress
+q324,sleeveless_dress,thin,sure,white floral lace sleeveless dress with neck bow
+q325,long_sleeve_top,regular,sure,light blue striped cotton button-down shirt
+q326,t_shirt,regular,unsure,black ribbed-knit puff-sleeve bodysuit
+q327,shorts,regular,sure,light-wash cuffed denim Bermuda shorts
+q328,trousers,regular,unsure,brown wide-leg pleated tailored trousers
+q329,trousers,regular,sure,black skinny denim jeans
+q330,long_coat,heavy,unsure,charcoal padded hooded winter parka
+q331,skirt,thick,sure,oatmeal tweed wool-blend A-line midi skirt
+q332,trousers,regular,sure,white denim straight-leg jeans
+q333,long_coat,heavy,unsure,burgundy quilted winter parka with faux-fur hood
+q334,blazer,thick,unsure,brown plaid wool-blend belted blazer
+q335,short_sleeve_shirt,regular,unsure,cream floral puff-sleeve woven blouse
+q336,t_shirt,regular,sure,white cotton graphic T-shirt with 1990 print
+q337,trousers,thin,unsure,black-and-white gingham lightweight wide-leg pants
+q338,long_sleeve_top,thin,sure,cream sheer-yoke ruffled bell-sleeve blouse
+q339,t_shirt,regular,sure,navy layered-hem cotton T-shirt
+q340,trousers,regular,sure,navy slim-fit cotton chino trousers
+q341,long_sleeve_top,thick,sure,yellow-and-black plaid flannel button-down shirt
+q342,long_coat,thick,sure,oatmeal brushed wool-blend oversized coat
+q343,trousers,thick,sure,black moto-paneled fleece sweatpants
+q344,skirt,regular,sure,berry pink paperbag tie-waist cotton skirt
+q345,trousers,regular,sure,black faux-leather moto trousers with quilted panels
+q346,short_sleeve_shirt,thin,sure,champagne satin V-neck short-sleeve blouse
+q347,short_sleeve_shirt,thin,sure,geometric-print lightweight woven short-sleeve blouse
+q348,trousers,regular,sure,black skinny denim jeans
+q349,shorts,thin,unsure,light grey lightweight linen-cotton drawstring shorts
+q350,short_jacket,thick,sure,camo onion-quilted lightly padded bomber jacket
+q351,sleeveless_dress,thin,unsure,bright orange-red tiered double-strap sundress
+q352,long_coat,thick,unsure,dark navy hooded fishtail winter parka
+q353,sweater,regular,sure,cream raglan-sleeve soft-knit turtleneck sweater
+q354,t_shirt,regular,sure,plain white cotton crew-neck T-shirt
+q355,t_shirt,regular,sure,navy cotton T-shirt with small chest print
+q356,long_sleeve_dress,thin,unsure,black tie-neck blouson-sleeve mini dress
+q357,skirt,regular,unsure,ombre sequined pencil skirt with elastic waist
+q358,long_coat,thick,sure,lavender brushed wool-blend tailored coat
+q359,t_shirt,thin,unsure,grey melange airy V-neck T-shirt
+q360,long_coat,thick,unsure,gold-and-black metallic brocade structured coat
+q361,long_sleeve_dress,regular,unsure,black half-zip hooded sweatshirt dress
+q362,long_coat,regular,sure,dark grey pinstripe belted hooded trench coat
+q363,sleeveless_top,regular,unsure,pair of silver floral earrings shown instead of garment
+q364,sweater,regular,unsure,camel cable-knit crewneck sweater
+q365,short_jacket,heavy,sure,black glossy quilted jacket with faux-fur collar
+q366,sweater,thick,sure,pink chunky ribbed-knit mock-neck sweater
+q367,sleeveless_top,regular,sure,black sleeveless top with lace yoke
+q368,trousers,thick,sure,olive-grey wide-wale corduroy pull-on pants
+q369,short_sleeve_shirt,regular,sure,burgundy short-sleeve cotton polo shirt
+q370,sweater,regular,sure,oatmeal soft-knit mock-neck sweater
+q371,t_shirt,regular,sure,close-up of white cotton T-shirt chest pocket print
+q372,sleeveless_top,thin,sure,tropical palm-print woven camisole top
+q373,short_jacket,regular,sure,stone cotton-twill coat with plaid collar lining
+q374,long_sleeve_top,thin,sure,black-and-white patterned sheer chiffon blouse
+q375,long_sleeve_dress,thick,unsure,black oversized knit hooded tunic dress
+q376,skirt,regular,unsure,grey ribbed-knit midi skirt with wide waistband
+q377,sweatshirt,regular,sure,navy cotton crewneck sweatshirt with beverage graphic
+q378,trousers,regular,unsure,acid-wash blue relaxed denim jeans styled with black top
+q379,long_coat,thick,sure,dusty-rose textured wool-blend single-breasted coat
+q380,blazer,regular,sure,black tailored blazer with contrast cuff lining
+q381,long_sleeve_top,regular,sure,sage-green button-down shirt with layered pointed collar
+q382,long_sleeve_top,thin,sure,navy floral ruched sheer mesh long-sleeve bodysuit
+q383,t_shirt,regular,sure,charcoal cotton crew-neck T-shirt with white text print
+q384,long_sleeve_top,regular,unsure,charcoal mandarin-collar woven cotton-linen shirt
+q385,long_sleeve_dress,regular,unsure,black one-shoulder long-sleeve textured mini dress
+q386,trousers,thick,sure,taupe brushed knit wide-leg tie-waist trousers
+q387,long_sleeve_dress,thin,sure,black sheer swiss-dot chiffon long-sleeve maxi dress
+q388,trousers,regular,unsure,olive-green pull-on wide-leg soft jersey trousers
+q389,short_jacket,thick,unsure,olive hooded zip jacket with faux-fur lined hood
+q390,short_jacket,heavy,sure,black glossy puffy down-style cropped puffer jacket
+q391,long_coat,thick,sure,camel double-breasted wool-blend long coat
+q392,long_sleeve_top,regular,unsure,navy-and-white striped boat-neck side-ruched top
+q393,trousers,regular,sure,acid-wash distressed drawstring denim jogger pants
+q394,short_jacket,heavy,sure,slate-blue hooded baffled puffer jacket
+q395,outer_vest,regular,unsure,olive sleeveless tailored longline vest over white top
+q396,trousers,regular,unsure,royal-blue three-stripe athletic track pants
+q397,t_shirt,regular,sure,white cotton crew-neck T-shirt with red graphic print
+q398,blazer,regular,sure,khaki-olive tailored single-breasted suit blazer
+q399,skirt,regular,sure,black flounced mini skirt with white floral embroidery
+q400,blazer,regular,unsure,grey herringbone tailored blazer with ruched sleeves
+q401,sweatshirt,regular,sure,split white-and-pink graphic pullover cotton hoodie
+q402,short_jacket,heavy,sure,black stand-collar quilted puffer jacket
+q403,long_sleeve_top,regular,unsure,black velvet-sheen long-sleeve crewneck top with chest embroidery
+q404,long_coat,thick,unsure,berry faux-suede belted open-front long coat
+q405,long_coat,heavy,sure,black hooded quilted long winter down coat
+q406,sleeveless_dress,regular,sure,navy-and-white striped spaghetti-strap cotton romper
+q407,sweater,thin,unsure,olive-brown sheer lightweight V-neck asymmetric-hem sweater
+q408,long_coat,heavy,sure,cream hooded puffy quilted winter coat
+q409,long_coat,thick,sure,black tailored three-button wool-blend overcoat
+q410,sweatshirt,regular,sure,rust-brown cotton pullover hoodie with kangaroo pocket
+q411,long_coat,thick,sure,navy-blue double-breasted wool long coat
+q412,trousers,regular,sure,grey elastic-cuff track pants with blue side stripes
+q413,sweatshirt,regular,sure,black crewneck cotton sweatshirt with small chest print
+q414,blazer,regular,unsure,grey plaid belted wrap blazer styled with pink trousers
+q415,cardigan,thick,unsure,dark-green embroidered wool-blend cardigan jacket with plaid trim
+q416,short_jacket,regular,sure,camel zip-front collared blouson jacket with ribbed hem
+q417,short_jacket,thick,sure,charcoal corduroy snap-front bomber jacket
+q418,long_sleeve_top,regular,sure,cream mock-neck ribbed long-sleeve top with shoulder buttons
+q419,short_sleeve_dress,thin,unsure,black floral airy woven short-sleeve wrap romper
+q420,trousers,regular,sure,medium-wash blue slim denim jeans with rolled cuffs
+q421,short_jacket,thick,sure,light-grey wide-wale corduroy boxy snap-front jacket
+q422,short_jacket,regular,sure,mustard-yellow hooded utility zip jacket
+q423,long_coat,regular,unsure,black smooth leather-look hooded zip coat
+q424,long_coat,thick,sure,grey-brown brushed wool-blend single-breasted coat
+q425,shorts,regular,sure,dark-brown cotton twill drawstring cargo shorts
+q426,sleeveless_dress,regular,unsure,magenta spaghetti-strap blouson-waist maxi jersey dress
+q427,sweater,regular,unsure,teal brushed fine-knit V-neck sweater
+q428,long_sleeve_top,thin,sure,black-and-red floral sheer chiffon tie-neck blouse
+q429,cardigan,thick,sure,black fluffy eyelash-knit open-front cardigan
+q430,skirt,thin,sure,cream polka-dot chiffon tiered ruffled maxi skirt
+q431,sweatshirt,thick,unsure,cream plush teddy-fleece zip hoodie with chest lettering
+q432,long_coat,thick,sure,black tailored wool-blend single-breasted coat
+q433,trousers,regular,sure,black pleated wide-leg suiting trousers
+q434,trousers,regular,sure,black drawstring cargo pants with strap details
+q435,long_coat,regular,sure,periwinkle-blue belted trench coat with ruffled cuffs
+q436,short_jacket,thick,unsure,charcoal brushed velour-fleece zip track jacket
+q437,short_sleeve_shirt,thin,unsure,pastel-pink puff-sleeve tiered cotton-gauze blouse
+q438,skirt,regular,sure,black faux-leather mini skirt with floral cutwork hem
+q439,short_sleeve_shirt,regular,sure,burgundy short-sleeve cotton pique polo shirt
+q440,long_coat,thick,sure,camel tailored wool-blend three-button overcoat
+q441,long_sleeve_top,thin,unsure,pink floral silk-chiffon tie-neck long-sleeve blouse
+q442,short_jacket,regular,sure,blush-pink denim jacket with grey jersey hood
+q443,long_sleeve_top,thin,unsure,heather-grey lightweight jersey curved-hem tunic top
+q444,trousers,regular,sure,charcoal washed tapered denim jeans with cuffed hems
+q445,short_sleeve_dress,regular,sure,black tailored cap-sleeve sheath pencil dress
+q446,sweatshirt,regular,sure,black embossed-pattern raglan crewneck sweatshirt
+q447,sweater,regular,unsure,cream sweetheart-neck ribbed-knit fitted sweater
+q448,long_sleeve_dress,thick,unsure,black oversized sweatshirt-fleece hoodie dress
+q449,skirt,thin,sure,red polka-dot sheer-hem button-slit midi skirt
+q450,short_jacket,regular,sure,brown leather collared button-front field jacket
+q451,sweatshirt,thick,sure,cream half-zip teddy-fleece pullover sweatshirt
+q452,long_sleeve_dress,thin,sure,ivory sheer tulle and lace long-sleeve midi dress
+q453,cardigan,regular,sure,oatmeal heathered open-front longline knit cardigan
+q454,short_jacket,thick,sure,charcoal chevron-quilted flat-padded stand-collar jacket
+q455,long_coat,heavy,sure,cream hooded puffy quilted winter down coat
+q456,long_coat,thick,sure,black tailored wool-blend overcoat with contrast buttons
+q457,short_jacket,thick,unsure,dark-brown glossy diamond-quilted hooded jacket
+q458,short_jacket,heavy,unsure,white hooded winter parka with baffled dark lining
+q459,sweatshirt,regular,sure,black full-zip cotton hoodie with kangaroo pocket
+q460,short_sleeve_shirt,regular,sure,white short-sleeve cotton polo shirt with logo
+q461,leggings,regular,unsure,slate-grey faux-leather pull-on skinny pants
+q462,sleeveless_top,thin,sure,olive-grey gathered-shoulder split-neck sheer woven top
+q463,long_coat,thick,sure,navy tailored wool-blend three-button overcoat
+q464,long_coat,thick,sure,dark-teal wool-blend oversized lapel long coat
+q465,short_jacket,thick,unsure,burgundy nylon bomber jacket with ribbed trim
+q466,trousers,regular,sure,black five-pocket slim denim jeans
+q467,short_jacket,regular,unsure,black glossy nylon multi-pocket utility jacket
+q468,short_jacket,regular,sure,pink-and-black colorblock half-snap pullover windbreaker
+q469,long_sleeve_dress,regular,unsure,black fit-and-flare dress with sheer mesh yoke and sleeves
+q470,short_jacket,thick,sure,patterned polar-fleece full-zip stand-collar jacket
+q471,long_coat,thick,unsure,cream belted wool-blend coat with faux-fur collar
+q472,short_jacket,thick,sure,cream polar-fleece full-zip jacket with chest pocket
+q473,leggings,regular,sure,black tonal-camo high-waist athletic compression leggings
+q474,skirt,regular,sure,pale-blush flared A-line skirt with lilac waistband trim
+q475,long_sleeve_top,thin,sure,cream floral sheer chiffon smocked-waist blouse
+q476,short_jacket,regular,sure,olive-green cotton canvas multi-pocket utility jacket
+q477,short_sleeve_shirt,thin,unsure,navy woven linen-blend short-sleeve button-down shirt
+q478,sleeveless_dress,thin,unsure,yellow tie-strap smocked-bodice satin sundress
+q479,blazer,regular,sure,navy relaxed-fit tailored blazer styled over white T-shirt
+q480,shorts,regular,sure,black frayed-hem distressed denim cutoff shorts
+q481,leggings,regular,sure,black-and-white floral high-waist athletic leggings
+q482,long_coat,thick,sure,grey-tweed belted coat with black contrast lapels
+q483,sweater,regular,sure,navy fine-knit half-zip mock-neck sweater
+q484,trousers,regular,sure,charcoal distressed skinny denim jeans with subtle studs
+q485,trousers,regular,sure,medium-wash drawstring denim jeans with floral embroidery
+q486,long_sleeve_top,regular,sure,navy-and-white striped peplum blouse with eyelet lace trim
+q487,long_coat,thick,unsure,terracotta padded frog-button linen-cotton winter coat
+q488,sweater,regular,sure,charcoal melange crewneck raglan-sleeve knit sweater
+q489,long_coat,regular,sure,beige double-breasted belted cotton-twill trench coat
+q490,sweater,thick,sure,black fuzzy mohair-like mock-neck raglan sweater
+q491,sweater,thick,sure,oatmeal speckled chunky ribbed-knit crewneck sweater
+q492,short_jacket,regular,unsure,navy-and-black colorblock zip bomber jacket with faux-leather trim
+q493,long_sleeve_top,thick,unsure,orange-and-black plaid brushed flannel hooded shirt-jacket
+q494,trousers,regular,unsure,close-up of blue denim jeans back pocket
+q495,long_sleeve_dress,thin,unsure,tan plaid tie-neck tiered lightweight midi dress
+q496,sleeveless_top,thin,sure,navy floral sheer lace mock-neck peplum top
+q497,t_shirt,regular,sure,navy-and-yellow striped boxy cotton T-shirt with line print
+q498,shorts,regular,sure,blue-and-white striped cotton chino shorts
+q499,short_jacket,heavy,unsure,plaid wool and glossy black nylon hooded puffer jacket
+q500,trousers,regular,sure,medium-wash straight-leg denim jeans with wide cuffs
+q501,long_sleeve_top,thin,sure,white mini-print V-neck sheer woven blouse
+q502,short_jacket,thick,unsure,burgundy corduroy jacket with faux-fur collar and lining
+q503,sweater,thick,unsure,sage-blue brushed fuzzy-knit crewneck sweater
+q504,short_sleeve_dress,thin,unsure,lavender floral chiffon ruffled romper worn alongside beige trench coat
+q505,short_sleeve_shirt,regular,sure,white-and-navy geometric patterned short-sleeve polo shirt
+q506,sleeveless_top,regular,sure,sage-green crushed-velvet V-neck camisole top
+q507,long_sleeve_dress,regular,sure,black velvet mock-neck long-sleeve dress with mesh keyhole
+q508,long_sleeve_top,thin,sure,olive-khaki sheer slub-knit high-low long-sleeve top
+q509,long_sleeve_top,thin,unsure,dusty-pink chiffon button-up blouse with black tie neck
+q510,sweatshirt,regular,unsure,brown oversized longline zip hoodie with kangaroo pocket
+q511,short_jacket,regular,unsure,black nylon zip bomber jacket with sleeve pocket
+q512,sweatshirt,regular,sure,forest-green cotton full-zip hoodie with kangaroo pocket
+q513,t_shirt,regular,unsure,white cotton crew-neck T-shirt with black skull graphic
+q514,short_sleeve_dress,thin,unsure,sage-green satin puff-sleeve button-front midi dress
+q515,skirt,regular,sure,black fluid crepe A-line pleated midi skirt
+q516,t_shirt,regular,sure,pale-lime plain cotton crew-neck T-shirt
+q517,sweater,regular,sure,periwinkle-blue fine-knit peplum-hem sweater
+q518,skirt,thick,sure,brown-and-beige plaid brushed wool-blend flared skirt
+q519,sweatshirt,regular,sure,black oversized crewneck sweatshirt with tonal chest lettering
+q520,long_sleeve_dress,regular,unsure,oatmeal wide-ribbed knit long-sleeve sweater dress
+q521,long_coat,heavy,unsure,dark-grey hooded insulated winter parka coat
+q522,long_coat,heavy,sure,pale-grey diamond-quilted belted puffer coat with fur hood
+q523,sweatshirt,regular,unsure,oversized turtleneck cotton sweatshirts worn by two models
+q524,trousers,regular,sure,purple satin-finish drawstring jogger pants with side stripes
+q525,sleeveless_dress,regular,sure,black sleeveless tank midi jersey dress with side slit
+q526,trousers,regular,unsure,navy slim-fit high-waist pull-on stretch pants
+q527,trousers,regular,sure,light-wash blue graphic-printed slim denim jeans
+q528,long_sleeve_top,thin,sure,taupe crinkled sheer gauze tie-neck peasant blouse
+q529,trousers,thick,sure,brown cotton-fleece cargo sweatpants with toggle hems
+q530,short_sleeve_dress,regular,unsure,hot-pink V-neck curved-hem jersey tunic dress
+q531,blazer,regular,unsure,white oversized blazer worn over black floral mini dress
+q532,short_jacket,thick,unsure,dusty-rose drawstring parka with faux-fur hood and fleece lining
+q533,sweater,regular,sure,cream asymmetric ribbed-knit mock-neck sweater
+q534,short_jacket,thick,sure,lilac-grey brushed wool-blend button-front shacket
+q535,trousers,regular,unsure,dark-grey drawstring athletic jogger pants
+q536,trousers,regular,sure,black pleated tailored suiting dress trousers
+q537,sweater,thick,unsure,purple-and-brown striped fuzzy-knit foldover-turtleneck poncho sweater
+q538,sweater,regular,sure,charcoal wool-blend turtleneck sweater with cream chest block
+q539,trousers,regular,sure,folded dark-blue denim jeans with leather waist patch
+q540,short_jacket,regular,unsure,light-grey snap-front windbreaker jacket with black hood
+q541,short_sleeve_shirt,regular,sure,mustard-yellow square-neck puff-sleeve cotton blouse
+q542,blazer,regular,sure,slate-blue oversized single-button tailored blazer
+q543,short_jacket,thick,unsure,cream windowpane-tweed belted jacket with faux-leather piping
+q544,long_sleeve_dress,regular,sure,black scoop-neck long-sleeve jersey mini dress
+q545,shorts,regular,sure,black elastic-waist woven nylon-twill shorts
+q546,long_sleeve_top,regular,unsure,black-and-cream leopard-print 3/4-sleeve boat-neck top
+q547,skirt,regular,sure,black-and-white floral tie-waist mini skirt
+q548,sleeveless_dress,thin,unsure,orange satin cowl-neck cross-strap slip dress
+q549,sweatshirt,regular,sure,pastel-pink oversized pullover cotton hoodie
+q550,long_sleeve_top,regular,sure,forest-green ribbed puff-shoulder long-sleeve top
+q551,,,,
+q552,,,,
+q553,,,,
+q554,,,,
+q555,,,,
+q556,,,,
+q557,,,,
+q558,,,,
+q559,,,,
+q560,,,,
+q561,,,,
+q562,,,,
+q563,,,,
+q564,,,,
+q565,,,,
+q566,,,,
+q567,,,,
+q568,,,,
+q569,,,,
+q570,,,,
+q571,,,,
+q572,,,,
+q573,,,,
+q574,,,,
+q575,,,,
+q576,,,,
+q577,,,,
+q578,,,,
+q579,,,,
+q580,,,,
+q581,,,,
+q582,,,,
+q583,,,,
+q584,,,,
+q585,,,,
+q586,,,,
+q587,,,,
+q588,,,,
+q589,,,,
+q590,,,,
+q591,,,,
+q592,,,,
+q593,,,,
+q594,,,,
+q595,,,,
+q596,,,,
+q597,,,,
+q598,,,,
+q599,,,,
+q600,,,,

@@ -1,0 +1,601 @@
+q,type,fabric,confidence,reason
+q001,sleeveless_dress,regular,sure,tiered fabric dress
+q002,short_sleeve_dress,regular,sure,striped cotton dress
+q003,leggings,regular,sure,opaque fitted leggings
+q004,skirt,thick,unsure,textured knitted skirt
+q005,sweater,regular,sure,smooth patterned knit
+q006,skirt,regular,unsure,printed woven skirt
+q007,long_coat,heavy,sure,puffy padded coat
+q008,sweatshirt,regular,sure,standard hoodie
+q009,short_sleeve_dress,thin,unsure,airy floral dress
+q010,short_jacket,regular,sure,denim jacket
+q011,short_jacket,heavy,sure,puffy padded jacket
+q012,trousers,regular,sure,denim jeans
+q013,sleeveless_top,thin,unsure,lightweight tank
+q014,t_shirt,regular,sure,cotton graphic tee
+q015,blazer,regular,sure,suit fabric
+q016,sweatshirt,regular,sure,standard sweatshirt
+q017,shorts,regular,sure,woven shorts
+q018,short_jacket,thick,unsure,flat quilted jacket
+q019,skirt,thick,unsure,plush pleated fabric
+q020,short_jacket,heavy,sure,puffy padded coat
+q021,sweater,thick,unsure,fuzzy knitted yarn
+q022,shorts,regular,sure,denim shorts
+q023,short_jacket,heavy,sure,puffy padded jacket
+q024,sweatshirt,regular,sure,standard hoodie
+q025,sweatshirt,regular,sure,standard sweatshirt
+q026,long_sleeve_top,regular,unsure,shiny woven shirt
+q027,t_shirt,regular,sure,plain cotton tee
+q028,long_coat,thick,unsure,structured cloth coat
+q029,short_jacket,heavy,sure,puffy padded jacket
+q030,short_sleeve_shirt,regular,sure,cotton polo shirt
+q031,short_sleeve_dress,thin,unsure,airy printed dress
+q032,short_jacket,heavy,sure,puffy padded jacket
+q033,sleeveless_top,regular,sure,plain tank top
+q034,shorts,regular,sure,printed woven shorts
+q035,short_jacket,regular,sure,thin shell jacket
+q036,long_sleeve_top,regular,sure,plain long sleeve tee
+q037,long_coat,regular,unsure,shell parka fabric
+q038,cardigan,regular,sure,long fine knit cardigan
+q039,long_sleeve_dress,thick,unsure,shirt dress in heavy cloth
+q040,long_coat,regular,unsure,shell parka fabric
+q041,long_sleeve_dress,thin,unsure,lightweight patterned shirt dress
+q042,short_sleeve_shirt,regular,sure,plain collared shirt
+q043,short_jacket,thick,unsure,structured suede looking jacket
+q044,long_coat,heavy,sure,long puffy coat
+q045,long_sleeve_top,regular,sure,pink woven shirt
+q046,sleeveless_top,regular,sure,plain tank top
+q047,shorts,thick,sure,sweatshirt fabric shorts
+q048,sleeveless_dress,thin,sure,airy sheer pleated fabric
+q049,trousers,regular,sure,plain tailored trousers
+q050,blazer,thick,unsure,plaid wool looking fabric
+q051,sweater,thick,sure,chunky textured knit
+q052,trousers,regular,unsure,cargo jogger fabric
+q053,sweater,regular,sure,ribbed fine knit
+q054,trousers,regular,sure,smooth woven joggers
+q055,short_jacket,thick,unsure,structured cloth jacket
+q056,sweatshirt,regular,sure,standard sweatshirt
+q057,trousers,regular,sure,woven trousers
+q058,short_jacket,heavy,unsure,padded parka with fur trim
+q059,skirt,regular,sure,smooth woven pencil skirt
+q060,sweatshirt,regular,sure,graphic sweatshirt
+q061,skirt,regular,sure,buttoned woven skirt
+q062,shorts,thin,unsure,airy lightweight shorts
+q063,skirt,thin,sure,flowy pleated skirt
+q064,sweatshirt,regular,sure,standard hoodie
+q065,sleeveless_top,regular,sure,printed tank
+q066,short_sleeve_dress,thin,unsure,airy long dress
+q067,short_jacket,regular,sure,light zip jacket
+q068,sweatshirt,regular,sure,standard hoodie
+q069,leggings,regular,sure,opaque fitted leggings
+q070,blazer,regular,sure,suit jacket
+q071,long_sleeve_dress,regular,unsure,knit dress silhouette
+q072,shorts,regular,sure,denim shorts
+q073,short_sleeve_shirt,regular,sure,ruffled cotton blouse
+q074,sweater,regular,sure,fine knit pullover
+q075,long_coat,regular,sure,trench coat
+q076,sweater,regular,sure,smooth knit pullover
+q077,skirt,regular,unsure,leather skirt with lace hem
+q078,short_jacket,thick,sure,plaid wool cloth jacket
+q079,shorts,thin,unsure,lightweight running shorts
+q080,short_sleeve_shirt,regular,unsure,collared fitted top
+q081,sweater,thick,sure,chunky cable knit
+q082,long_sleeve_top,thin,sure,sheer lace blouse
+q083,trousers,regular,sure,striped woven trousers
+q084,sweater,regular,sure,fine smooth knit
+q085,shorts,thick,unsure,sweatshirt fabric shorts
+q086,long_sleeve_top,thick,unsure,heavy overshirt fabric
+q087,trousers,regular,sure,tailored trousers
+q088,sweatshirt,regular,sure,standard hoodie
+q089,short_jacket,regular,unsure,shell coat with fur collar
+q090,short_jacket,regular,sure,light bomber jacket
+q091,short_sleeve_shirt,regular,sure,white collared shirt
+q092,sweater,thick,unsure,fuzzy pink knit
+q093,long_sleeve_top,thin,sure,airy wrap blouse
+q094,sweatshirt,regular,sure,standard hoodie
+q095,t_shirt,regular,sure,plain cotton tee
+q096,outer_vest,heavy,sure,puffy padded vest
+q097,leggings,regular,sure,opaque fitted leggings
+q098,long_coat,heavy,sure,long puffy coat
+q099,short_jacket,thick,unsure,heavy wool cloth jacket
+q100,trousers,regular,sure,utility overalls
+q101,t_shirt,regular,unsure,printed short sleeve top
+q102,trousers,regular,sure,denim jeans
+q103,trousers,regular,sure,light woven trousers
+q104,trousers,thick,unsure,patterned fleece joggers
+q105,trousers,thick,sure,sweatshirt fabric joggers
+q106,trousers,thick,unsure,sweatpants fabric
+q107,blazer,regular,sure,plaid suit jacket
+q108,sweatshirt,regular,sure,cropped hoodie
+q109,sleeveless_dress,regular,unsure,colorblock dress
+q110,short_jacket,regular,sure,leather jacket
+q111,long_coat,regular,unsure,parka shell fabric
+q112,sweater,regular,sure,ribbed knit pullover
+q113,long_sleeve_top,regular,unsure,smooth opaque fabric closeup
+q114,short_sleeve_shirt,regular,sure,polo shirt
+q115,long_coat,heavy,sure,long puffy coat
+q116,long_sleeve_top,thin,unsure,airy white blouse
+q117,long_sleeve_top,regular,sure,white woven shirt
+q118,blazer,regular,sure,printed suit jacket
+q119,t_shirt,regular,sure,graphic short sleeve tee
+q120,short_jacket,regular,unsure,parka with fur trim
+q121,short_sleeve_shirt,regular,unsure,puff sleeve woven blouse
+q122,sweatshirt,regular,sure,standard hoodie
+q123,trousers,regular,sure,patterned woven trousers
+q124,sweatshirt,regular,sure,standard hoodie
+q125,short_sleeve_shirt,regular,sure,puff sleeve top
+q126,trousers,thick,sure,plaid wool fabric
+q127,blazer,thick,unsure,dark wool cloth closeup
+q128,trousers,regular,sure,woven joggers
+q129,short_jacket,thick,sure,denim with fleece lining
+q130,sleeveless_dress,thin,unsure,flowy strappy dress
+q131,long_sleeve_top,regular,sure,floral printed top
+q132,short_jacket,heavy,sure,puffy padded jacket
+q133,short_jacket,regular,sure,thin shell jacket
+q134,t_shirt,regular,sure,cotton graphic tee
+q135,long_coat,thick,unsure,structured cloth coat
+q136,trousers,regular,sure,black denim jeans
+q137,long_sleeve_top,thin,unsure,airy pleated blouse
+q138,sweatshirt,regular,sure,graphic hoodie
+q139,short_jacket,thin,unsure,very light mesh jacket
+q140,long_sleeve_top,regular,unsure,plain jersey turtleneck
+q141,shorts,regular,sure,printed cotton shorts
+q142,sweatshirt,regular,sure,standard hoodie
+q143,short_sleeve_dress,thin,sure,sheer flowy dress
+q144,long_sleeve_dress,thin,unsure,airy printed long dress
+q145,leggings,regular,sure,opaque fitted leggings
+q146,short_jacket,regular,sure,light bomber jacket
+q147,short_jacket,thick,unsure,heavy wool cloth jacket
+q148,long_sleeve_top,thin,unsure,airy white blouse
+q149,short_jacket,heavy,sure,puffy padded jacket
+q150,long_sleeve_top,thin,unsure,light floral fabric closeup
+q151,long_sleeve_dress,regular,unsure,printed open front dress
+q152,t_shirt,regular,sure,plain cotton tee
+q153,short_jacket,thick,sure,velvet looking bomber
+q154,blazer,regular,sure,suit jacket
+q155,t_shirt,regular,sure,plain cotton tee
+q156,skirt,thin,sure,airy linen skirt
+q157,blazer,thick,unsure,structured wool cloth
+q158,short_jacket,regular,unsure,parka shell fabric
+q159,trousers,thin,sure,airy linen trousers
+q160,blazer,regular,sure,tailored suit jacket
+q161,cardigan,regular,unsure,open front fine knit
+q162,t_shirt,regular,sure,plain cotton tee
+q163,long_coat,regular,sure,trench coat
+q164,short_jacket,heavy,sure,whole fur jacket
+q165,skirt,thick,unsure,ribbed knit skirt
+q166,sweatshirt,regular,sure,standard sweatshirt
+q167,short_jacket,regular,sure,light shell jacket
+q168,sweatshirt,regular,sure,standard hoodie
+q169,sleeveless_dress,regular,sure,overall dress
+q170,sweatshirt,thick,unsure,fleece looking pullover
+q171,short_jacket,regular,sure,light bomber jacket
+q172,long_sleeve_dress,thin,unsure,airy dark dress
+q173,sleeveless_dress,thin,sure,light lace dress
+q174,short_sleeve_dress,regular,unsure,cold shoulder dress
+q175,skirt,regular,sure,plain woven skirt
+q176,sweater,thick,sure,chunky orange knit
+q177,long_sleeve_dress,regular,unsure,knit top with pleated dress
+q178,long_coat,regular,sure,black shell coat
+q179,trousers,regular,sure,black denim trousers
+q180,short_jacket,heavy,sure,puffy padded jacket
+q181,long_sleeve_dress,thin,sure,airy gathered dress
+q182,t_shirt,regular,sure,graphic cotton tee
+q183,short_jacket,regular,sure,light bomber jacket
+q184,trousers,regular,sure,tailored trousers
+q185,trousers,regular,sure,striped woven trousers
+q186,sweater,regular,sure,smooth knit pullover
+q187,long_coat,thick,sure,plaid wool cloth coat
+q188,skirt,thick,unsure,plaid wool cloth skirt
+q189,sleeveless_dress,regular,unsure,plain strappy jersey dress
+q190,trousers,thick,unsure,sweatpants fabric
+q191,skirt,regular,sure,denim skirt
+q192,shorts,regular,sure,light woven shorts
+q193,long_sleeve_top,regular,sure,denim shirt
+q194,skirt,thin,unsure,airy floral skirt
+q195,long_sleeve_dress,thin,unsure,airy cotton tunic dress
+q196,leggings,regular,sure,opaque stirrup leggings
+q197,shorts,regular,sure,denim shorts
+q198,short_jacket,thick,unsure,lightly padded front panel
+q199,long_coat,regular,sure,trench coat
+q200,short_jacket,thick,unsure,flat quilted jacket
+q201,trousers,regular,sure,black denim jeans
+q202,short_sleeve_shirt,regular,unsure,white ruffled top
+q203,sweater,regular,sure,ribbed knit pullover
+q204,shorts,regular,sure,cotton cargo shorts
+q205,sleeveless_dress,thin,unsure,airy patterned dress
+q206,short_sleeve_shirt,regular,sure,white puff sleeve blouse
+q207,trousers,thick,unsure,corduroy looking trousers
+q208,long_sleeve_dress,thin,unsure,airy tiered dress
+q209,trousers,regular,sure,black denim trousers
+q210,short_sleeve_shirt,regular,sure,polo shirt
+q211,sweater,regular,sure,ribbed knit pullover
+q212,t_shirt,regular,sure,graphic tee
+q213,short_jacket,regular,sure,leather bomber jacket
+q214,t_shirt,regular,sure,white pocket tee
+q215,t_shirt,regular,sure,graphic cotton tee
+q216,t_shirt,regular,sure,black fitted tee
+q217,long_sleeve_top,regular,sure,denim button shirt
+q218,short_sleeve_shirt,regular,sure,printed puff sleeve top
+q219,sweatshirt,regular,sure,plain sweatshirt
+q220,long_sleeve_top,thin,unsure,airy patterned overshirt
+q221,outer_vest,thick,sure,flat quilted vest
+q222,trousers,thick,sure,sweatpants fabric
+q223,short_jacket,thin,unsure,lightweight windbreaker
+q224,sleeveless_dress,thin,sure,airy plaid dress
+q225,sweater,regular,sure,fine knit pullover
+q226,long_coat,thick,unsure,structured cloth coat
+q227,short_sleeve_dress,regular,sure,striped jersey dress
+q228,t_shirt,regular,sure,graphic cotton tee
+q229,shorts,regular,sure,camouflage woven shorts
+q230,short_jacket,heavy,sure,puffy padded jacket
+q231,blazer,thick,unsure,velvet cloth jacket
+q232,long_coat,regular,sure,beltted trench coat
+q233,long_sleeve_top,regular,sure,ruched jersey top
+q234,sleeveless_top,thin,unsure,light printed camisole
+q235,trousers,thick,sure,sweatpants fabric
+q236,skirt,thin,sure,light floral wrap skirt
+q237,long_sleeve_top,regular,unsure,ribbed jersey turtleneck
+q238,trousers,regular,sure,denim jeans
+q239,outer_vest,heavy,sure,puffy padded vest
+q240,sleeveless_dress,thin,unsure,light strappy dress
+q241,trousers,thick,sure,sweatpants fabric
+q242,long_sleeve_top,regular,sure,fitted jersey turtleneck
+q243,long_sleeve_top,regular,sure,white woven shirt
+q244,long_sleeve_dress,thin,unsure,flowy burgundy dress
+q245,shorts,thick,unsure,sweatshirt fabric shorts
+q246,long_coat,regular,sure,shell parka coat
+q247,long_coat,thick,unsure,lined parka with fur trim
+q248,short_jacket,heavy,sure,puffy padded jacket
+q249,long_sleeve_top,regular,sure,striped woven shirt
+q250,t_shirt,regular,sure,plain cotton tee
+q251,long_sleeve_top,regular,sure,plain jersey top
+q252,short_jacket,regular,sure,denim jacket
+q253,sleeveless_dress,regular,unsure,buttoned fitted dress
+q254,sweater,regular,sure,patterned knit pullover
+q255,sweatshirt,regular,sure,plain sweatshirt
+q256,trousers,regular,sure,plain woven trousers
+q257,long_sleeve_top,regular,sure,black woven shirt
+q258,skirt,regular,unsure,plain long skirt
+q259,sleeveless_top,thin,unsure,light camisole
+q260,long_coat,thick,unsure,white wool coat
+q261,long_coat,regular,sure,light trench coat
+q262,skirt,thin,unsure,shiny pleated fabric
+q263,skirt,thick,unsure,velvet embroidered skirt
+q264,outer_vest,heavy,sure,long puffy vest
+q265,long_sleeve_top,regular,sure,fitted jersey top
+q266,sweatshirt,regular,sure,standard hoodie
+q267,trousers,regular,sure,wide leg woven trousers
+q268,outer_vest,heavy,sure,puffy padded vest
+q269,short_sleeve_shirt,regular,sure,ruffled white blouse
+q270,short_jacket,heavy,sure,puffy padded jacket
+q271,long_coat,thick,sure,heavy wool cloth coat
+q272,trousers,thick,unsure,sweatpants fabric
+q273,t_shirt,regular,sure,plain cotton tee
+q274,long_sleeve_dress,thin,unsure,flowy green dress
+q275,blazer,regular,sure,tailored jacket
+q276,long_sleeve_top,regular,sure,red jersey turtleneck
+q277,trousers,regular,sure,denim overalls
+q278,trousers,regular,sure,denim jeans
+q279,long_sleeve_dress,thin,unsure,printed airy shirt dress
+q280,short_jacket,regular,sure,light bomber jacket
+q281,leggings,regular,sure,opaque fitted leggings
+q282,short_jacket,thick,unsure,heavily textured jacket
+q283,skirt,regular,sure,plain woven skirt
+q284,leggings,regular,sure,opaque fitted leggings
+q285,outer_vest,thick,unsure,flat padded vest
+q286,sleeveless_top,thin,unsure,light ruffled tank
+q287,long_coat,regular,sure,red trench coat
+q288,skirt,regular,unsure,structured woven skirt
+q289,short_sleeve_shirt,regular,sure,collared woven shirt
+q290,trousers,regular,unsure,synthetic track trousers
+q291,short_sleeve_shirt,regular,sure,white patterned shirt
+q292,sweater,regular,sure,fine knit pullover
+q293,sleeveless_dress,thin,sure,airy tiered dress
+q294,long_coat,thick,unsure,heavy wool coat
+q295,trousers,regular,sure,khaki cotton trousers
+q296,trousers,regular,sure,black denim jeans
+q297,trousers,thick,sure,sweatpants fabric
+q298,long_sleeve_dress,thin,unsure,flowy patterned dress
+q299,long_coat,regular,unsure,leather trench coat
+q300,long_sleeve_dress,regular,unsure,knit dress with striped panel
+q301,short_jacket,heavy,unsure,puffy white jacket
+q302,sweater,regular,sure,fine textured knit
+q303,long_sleeve_top,regular,sure,graphic long sleeve tee
+q304,trousers,regular,sure,tailored gray trousers
+q305,long_coat,thick,unsure,wool looking coat
+q306,short_jacket,heavy,sure,whole teddy fleece jacket
+q307,short_jacket,heavy,sure,puffy padded jacket
+q308,trousers,regular,sure,denim jeans
+q309,skirt,regular,sure,buttoned woven skirt
+q310,blazer,regular,sure,suit jacket
+q311,long_sleeve_dress,regular,unsure,yellow jersey dress
+q312,blazer,regular,unsure,plaid suit cloth closeup
+q313,sweatshirt,regular,sure,standard hoodie
+q314,long_sleeve_top,regular,sure,plain long sleeve tops
+q315,short_sleeve_dress,thin,unsure,airy floral dress
+q316,long_sleeve_dress,thin,unsure,printed shirt dress
+q317,blazer,regular,sure,black suit jacket
+q318,sweater,regular,sure,smooth knit pullover
+q319,trousers,regular,sure,black denim trousers
+q320,long_coat,regular,sure,belted tailored coat
+q321,long_coat,thick,sure,plaid wool coat
+q322,sleeveless_dress,regular,unsure,strappy jersey dress
+q323,short_sleeve_dress,thin,unsure,airy floral dress
+q324,sleeveless_dress,thin,sure,sheer lace dress
+q325,long_sleeve_top,regular,sure,blue woven shirt
+q326,short_sleeve_shirt,regular,unsure,black puff sleeve bodysuit
+q327,shorts,regular,sure,denim shorts
+q328,trousers,regular,sure,wide leg woven trousers
+q329,trousers,regular,sure,black denim trousers
+q330,long_coat,heavy,unsure,padded long coat
+q331,skirt,thick,unsure,heavy patchwork cloth
+q332,trousers,regular,sure,white denim trousers
+q333,long_coat,heavy,sure,puffy padded coat
+q334,blazer,thick,sure,plaid wool cloth jacket
+q335,short_sleeve_shirt,regular,sure,printed short sleeve shirt
+q336,t_shirt,regular,sure,graphic cotton tee
+q337,trousers,thin,unsure,airy check trousers
+q338,long_sleeve_top,thin,unsure,airy white blouse
+q339,t_shirt,regular,sure,plain cotton tee
+q340,trousers,regular,sure,black denim trousers
+q341,long_sleeve_top,thick,sure,flannel checked shirt
+q342,long_coat,thick,sure,heavy wool coat
+q343,trousers,thick,sure,sweatpants fabric
+q344,skirt,regular,sure,plain woven skirt
+q345,trousers,regular,sure,leather trousers
+q346,short_sleeve_shirt,thin,sure,shiny silk blouse
+q347,short_sleeve_shirt,regular,sure,printed woven shirt
+q348,trousers,regular,sure,plain black trousers
+q349,shorts,thin,unsure,lightweight woven shorts
+q350,short_jacket,thick,sure,quilted camouflage jacket
+q351,sleeveless_dress,thin,sure,airy tiered sundress
+q352,long_coat,regular,sure,hooded shell parka
+q353,sweater,regular,sure,fine knit turtleneck
+q354,t_shirt,regular,sure,plain white tee
+q355,t_shirt,regular,sure,plain blue tee
+q356,long_sleeve_dress,regular,unsure,plain collared dress
+q357,skirt,regular,unsure,sequin covered skirt
+q358,long_coat,thick,sure,heavy wool cloth coat
+q359,t_shirt,regular,sure,plain gray tee
+q360,long_sleeve_dress,thick,unsure,heavy brocade dress
+q361,long_sleeve_dress,thick,unsure,sweatshirt fabric dress
+q362,long_coat,regular,sure,hooded trench coat
+q363,sleeveless_top,regular,unsure,photo shows jewelry no garment
+q364,sweater,regular,sure,ribbed knit pullover
+q365,short_jacket,heavy,sure,puffy padded jacket
+q366,sweater,thick,sure,fluffy pink knit
+q367,sleeveless_top,thin,unsure,light lace tank
+q368,trousers,thick,sure,corduroy fabric
+q369,short_sleeve_shirt,regular,sure,polo shirt
+q370,sweater,thick,sure,fuzzy knit pullover
+q371,t_shirt,regular,unsure,graphic pocket tee closeup
+q372,sleeveless_top,thin,sure,airy floral tank
+q373,short_jacket,regular,sure,light cotton jacket
+q374,long_sleeve_top,thin,unsure,light printed blouse
+q375,long_sleeve_dress,regular,unsure,plain hooded dress
+q376,skirt,thick,unsure,knit pencil skirt
+q377,sweatshirt,regular,sure,graphic sweatshirt
+q378,trousers,regular,sure,denim jeans
+q379,long_coat,thick,sure,wool cloth coat
+q380,blazer,regular,sure,suit jacket
+q381,long_sleeve_top,thin,sure,shiny silk shirt
+q382,long_sleeve_top,regular,unsure,printed jersey bodysuit
+q383,t_shirt,regular,sure,graphic cotton tee
+q384,short_jacket,regular,sure,denim jacket
+q385,long_sleeve_dress,regular,unsure,one shoulder fitted dress
+q386,trousers,thin,unsure,airy wide trousers
+q387,long_sleeve_dress,thin,unsure,airy black dress
+q388,trousers,regular,sure,wide leg woven trousers
+q389,short_jacket,regular,sure,light shell jacket
+q390,short_jacket,heavy,sure,glossy puffy jacket
+q391,long_coat,thick,sure,wool cloth coat
+q392,long_sleeve_top,regular,unsure,striped jersey top
+q393,trousers,regular,sure,denim joggers
+q394,short_jacket,heavy,sure,puffy padded jacket
+q395,outer_vest,thick,unsure,structured sleeveless coat
+q396,trousers,regular,unsure,synthetic track trousers
+q397,t_shirt,regular,sure,graphic cotton tee
+q398,blazer,regular,sure,tailored suit jacket
+q399,skirt,regular,sure,printed woven skirt
+q400,blazer,regular,sure,plaid suit jacket
+q401,sweatshirt,regular,sure,graphic hoodie
+q402,short_jacket,heavy,sure,puffy padded jacket
+q403,long_sleeve_top,regular,sure,black jersey top
+q404,long_coat,thick,unsure,wool cloth coat
+q405,short_jacket,heavy,sure,puffy padded jacket
+q406,sleeveless_dress,regular,unsure,striped romper
+q407,sweater,regular,sure,fine knit pullover
+q408,long_coat,heavy,sure,puffy padded coat
+q409,long_coat,thick,sure,wool cloth coat
+q410,sweatshirt,regular,sure,standard hoodie
+q411,long_coat,thick,sure,wool cloth coat
+q412,trousers,regular,unsure,synthetic track trousers
+q413,sweatshirt,regular,sure,standard sweatshirt
+q414,blazer,regular,sure,tailored suit jacket
+q415,cardigan,thick,unsure,heavy textured open knit
+q416,short_jacket,regular,sure,light bomber jacket
+q417,short_jacket,thick,sure,fleece pile jacket
+q418,long_sleeve_top,regular,sure,plain jersey top
+q419,short_sleeve_dress,thin,unsure,airy floral dress
+q420,trousers,regular,sure,denim jeans
+q421,short_jacket,thick,sure,corduroy jacket
+q422,short_jacket,regular,sure,light shell jacket
+q423,long_coat,regular,sure,leather long coat
+q424,long_coat,thick,sure,wool cloth coat
+q425,shorts,regular,sure,cotton cargo shorts
+q426,sleeveless_dress,regular,unsure,plain strappy dress
+q427,sweater,regular,sure,fine knit pullover
+q428,long_sleeve_top,thin,sure,sheer floral blouse
+q429,cardigan,thick,sure,fluffy hairy knit
+q430,skirt,thin,sure,airy tiered skirt
+q431,sweatshirt,thick,sure,whole fleece hoodie
+q432,long_coat,thick,sure,wool cloth coat
+q433,trousers,regular,sure,wide leg woven trousers
+q434,trousers,regular,sure,cargo woven trousers
+q435,long_coat,regular,sure,light trench coat
+q436,short_jacket,thick,sure,suede jacket
+q437,short_sleeve_shirt,thin,unsure,light puff sleeve blouse
+q438,skirt,regular,sure,leather skirt
+q439,short_sleeve_shirt,regular,sure,polo shirt
+q440,long_coat,thick,sure,wool cloth coat
+q441,long_sleeve_top,thin,sure,shiny silk blouse
+q442,short_jacket,regular,sure,denim jacket
+q443,long_sleeve_dress,regular,unsure,plain jersey dress
+q444,trousers,regular,sure,black denim jeans
+q445,short_sleeve_dress,regular,sure,plain fitted dress
+q446,sweatshirt,regular,sure,plain sweatshirt
+q447,sweater,regular,sure,fine knit pullover
+q448,sweatshirt,regular,sure,hoodie dress shape
+q449,skirt,thin,unsure,light polka dot skirt
+q450,short_jacket,regular,sure,leather jacket
+q451,sweatshirt,regular,sure,zip neck sweatshirt
+q452,sleeveless_dress,thin,sure,airy white dress
+q453,cardigan,regular,sure,long open knit cardigan
+q454,short_jacket,thick,sure,flat quilted jacket
+q455,long_coat,heavy,sure,puffy padded coat
+q456,long_coat,thick,sure,wool cloth coat
+q457,short_jacket,thick,sure,flat quilted jacket
+q458,short_jacket,heavy,unsure,padded white jacket
+q459,sweatshirt,regular,sure,plain zip sweatshirt
+q460,short_sleeve_shirt,regular,sure,polo shirt
+q461,leggings,regular,sure,leather leggings
+q462,sleeveless_top,thin,sure,light gathered blouse
+q463,long_coat,thick,sure,wool cloth coat
+q464,long_coat,thick,sure,wool cloth coat
+q465,short_jacket,regular,sure,light bomber jacket
+q466,trousers,regular,sure,black denim jeans
+q467,short_jacket,heavy,sure,glossy puffy jacket
+q468,short_jacket,regular,sure,light shell jacket
+q469,long_sleeve_dress,thin,sure,sheer sleeve dress
+q470,cardigan,thick,sure,patterned heavy knit
+q471,long_coat,thick,sure,wool cloth coat with fur trim
+q472,long_sleeve_top,thick,unsure,fleece pullover shirt
+q473,leggings,regular,unsure,synthetic stretch fabric closeup
+q474,skirt,regular,unsure,smooth woven skirt
+q475,long_sleeve_dress,thin,unsure,airy floral dress
+q476,short_jacket,thick,sure,heavy cotton utility jacket
+q477,short_sleeve_shirt,regular,sure,collared woven shirt
+q478,sleeveless_dress,thin,unsure,airy gathered romper
+q479,blazer,regular,sure,tailored suit jacket
+q480,shorts,regular,sure,denim shorts
+q481,leggings,regular,sure,opaque printed leggings
+q482,long_coat,thick,sure,heavy wool cloth coat
+q483,sweatshirt,regular,sure,zip neck sweatshirt
+q484,trousers,regular,sure,denim jeans
+q485,trousers,regular,sure,denim joggers
+q486,short_sleeve_shirt,regular,unsure,layered peplum blouse
+q487,long_coat,thick,unsure,lightly padded long coat
+q488,sweater,regular,sure,fine knit pullover
+q489,long_coat,regular,sure,trench coat
+q490,sweater,regular,sure,smooth knit turtleneck
+q491,sweater,thick,sure,fuzzy thick knit
+q492,short_jacket,regular,sure,mixed fabric bomber jacket
+q493,long_sleeve_top,thick,sure,flannel checked shirt
+q494,shorts,regular,unsure,denim fabric closeup
+q495,long_sleeve_dress,thick,unsure,flannel checked dress
+q496,sleeveless_top,thin,sure,sheer lace blouse
+q497,t_shirt,regular,sure,striped cotton tee
+q498,shorts,regular,sure,light woven shorts
+q499,short_jacket,heavy,sure,puffy padded jacket
+q500,trousers,regular,sure,denim jeans
+q501,long_sleeve_top,regular,sure,printed woven blouse
+q502,short_jacket,heavy,sure,whole shearling jacket
+q503,sweater,regular,sure,fine knit pullover
+q504,long_coat,regular,sure,beige trench coat
+q505,short_sleeve_shirt,regular,sure,checked polo shirt
+q506,sleeveless_top,thin,unsure,sequined camisole
+q507,long_sleeve_dress,thick,unsure,velvet long dress
+q508,sweater,regular,sure,fine knit pullover
+q509,long_sleeve_top,regular,sure,pink bow blouse
+q510,sweatshirt,regular,sure,zip hoodie
+q511,short_jacket,regular,sure,light bomber jacket
+q512,sweatshirt,regular,sure,zip hoodie
+q513,t_shirt,regular,sure,graphic cotton tee
+q514,short_sleeve_dress,thin,unsure,light satin dress
+q515,skirt,regular,sure,smooth satin skirt
+q516,t_shirt,regular,sure,plain cotton tee
+q517,sweater,regular,sure,fine knit pullover
+q518,skirt,thick,unsure,plaid wool skirt
+q519,sweatshirt,regular,sure,plain sweatshirt
+q520,long_sleeve_dress,regular,unsure,ribbed knit dress
+q521,long_coat,heavy,sure,long puffy coat
+q522,long_coat,heavy,sure,puffy quilted coat
+q523,sweatshirt,regular,sure,oversized hoodie
+q524,trousers,regular,unsure,shiny synthetic joggers
+q525,sleeveless_dress,regular,unsure,plain sleeveless dress
+q526,leggings,regular,sure,opaque fitted leggings
+q527,trousers,regular,sure,denim jeans
+q528,long_sleeve_top,thin,unsure,light ruffled blouse
+q529,trousers,regular,sure,cargo woven trousers
+q530,t_shirt,regular,sure,plain pink tee
+q531,blazer,regular,sure,light suit jacket
+q532,short_jacket,thick,unsure,parka with fur trim
+q533,sweater,regular,sure,ribbed knit turtleneck
+q534,short_jacket,thick,sure,wool cloth overshirt
+q535,trousers,regular,unsure,synthetic joggers
+q536,trousers,regular,sure,tailored black trousers
+q537,sweater,thick,sure,fluffy striped knit
+q538,sweater,regular,sure,colorblock knit turtleneck
+q539,trousers,regular,unsure,denim shorts closeup
+q540,short_jacket,regular,sure,light shell jacket
+q541,short_sleeve_shirt,regular,sure,orange puff sleeve blouse
+q542,blazer,regular,sure,tailored suit jacket
+q543,blazer,thick,unsure,plaid wool suit jacket
+q544,long_sleeve_top,regular,unsure,plain jersey tunic
+q545,shorts,regular,sure,synthetic woven shorts
+q546,short_sleeve_dress,thin,unsure,airy patterned dress
+q547,skirt,regular,sure,printed woven skirt
+q548,sleeveless_dress,regular,unsure,orange strappy dress
+q549,sweatshirt,regular,sure,standard hoodie
+q550,sweater,regular,sure,ribbed knit pullover
+q551,short_jacket,thick,sure,wool cloth jacket
+q552,long_sleeve_top,regular,sure,green woven shirt
+q553,long_sleeve_dress,regular,unsure,striped shirt dress
+q554,short_sleeve_shirt,regular,sure,black puff sleeve blouse
+q555,short_jacket,thick,unsure,brocade floral jacket
+q556,t_shirt,regular,sure,plain cotton tee
+q557,cardigan,regular,sure,open front knit cardigan
+q558,long_sleeve_top,regular,sure,blue woven shirt
+q559,long_coat,regular,sure,light hooded parka
+q560,long_coat,heavy,sure,puffy padded coat
+q561,trousers,regular,sure,khaki cotton trousers
+q562,short_jacket,thick,unsure,lined parka with fur trim
+q563,long_coat,thick,sure,wool cloth coat
+q564,t_shirt,regular,sure,pink cotton tee
+q565,short_sleeve_shirt,regular,sure,green collared shirt
+q566,long_coat,regular,sure,black shell parka
+q567,short_sleeve_shirt,regular,sure,printed collared shirt
+q568,long_coat,heavy,sure,whole fur coat
+q569,trousers,regular,unsure,printed woven trousers
+q570,blazer,thick,unsure,brocade structured jacket
+q571,long_sleeve_top,thin,unsure,light sheer blouse
+q572,long_sleeve_dress,thin,sure,sheer lace dress
+q573,short_sleeve_dress,thin,unsure,light lace dress
+q574,long_sleeve_top,thin,unsure,airy blue blouse
+q575,long_sleeve_dress,regular,unsure,plain black jersey dress
+q576,short_jacket,regular,sure,light shell jacket
+q577,long_coat,regular,sure,plaid trench coat
+q578,sweater,thick,sure,chunky cable knit
+q579,long_coat,thick,unsure,lined parka with fur trim
+q580,sweatshirt,regular,sure,graphic hoodie
+q581,sleeveless_dress,thin,unsure,airy printed romper
+q582,trousers,regular,sure,cargo woven trousers
+q583,long_sleeve_top,thin,sure,sheer patterned blouse
+q584,short_jacket,heavy,sure,puffy padded jacket
+q585,trousers,regular,sure,tailored black trousers
+q586,short_sleeve_shirt,regular,sure,blue collared shirt
+q587,sleeveless_top,regular,sure,plain tank top
+q588,skirt,thick,sure,wool cloth skirt
+q589,trousers,regular,sure,denim jeans
+q590,long_coat,thick,sure,red wool cloth coat
+q591,sweater,thick,sure,chunky patterned knit
+q592,short_jacket,regular,sure,light zip jacket
+q593,long_sleeve_top,thick,sure,flannel checked shirt
+q594,trousers,thick,sure,sweatpants fabric
+q595,long_sleeve_dress,regular,unsure,knit colorblock dress
+q596,long_sleeve_top,thin,unsure,light printed blouse
+q597,long_sleeve_dress,thin,unsure,airy yellow dress
+q598,sweatshirt,regular,sure,lace up sweatshirt
+q599,blazer,regular,sure,tailored suit jacket
+q600,sleeveless_dress,thin,unsure,airy floral dress
